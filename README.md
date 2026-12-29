@@ -4,7 +4,7 @@
 
 Step-by-step AI guidance for formalizing a business in Kenya — KRA registration, county permits, NHIF/NSSF compliance, and tax obligations — explained in plain Swahili.
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://biasharaai.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://biashara.streamlit.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## The Problem
